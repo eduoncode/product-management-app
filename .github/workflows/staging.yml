@@ -95,7 +95,7 @@ jobs:
           echo "Branch: develop" >> staging-release/BUILD_INFO.txt
 
       - name: Upload staging artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: staging-build-${{ steps.version.outputs.commit_sha }}
           path: staging-release/

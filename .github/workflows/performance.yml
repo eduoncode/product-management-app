@@ -73,7 +73,7 @@ jobs:
           echo "Frontend dist size: $(du -sh dist/ | cut -f1)"
 
       - name: Upload benchmark results
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: benchmark-results
           path: |
