@@ -162,7 +162,7 @@ jobs:
           Write-Host "Build file verified: build/bin/${{ matrix.platform.filename }}"
 
       - name: Upload artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: ${{ matrix.platform.filename }}
           path: build/bin/${{ matrix.platform.filename }}

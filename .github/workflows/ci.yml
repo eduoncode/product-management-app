@@ -80,7 +80,7 @@ jobs:
         run: wails build --clean --platform linux/amd64
 
       - name: Upload build artifacts
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v5
         with:
           name: ci-build-linux
           path: build/bin/
